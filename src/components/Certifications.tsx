@@ -8,6 +8,9 @@ const CERT_IMAGES = [
   '/media/certifications/patents-trademarks.jpg',
 ]
 
+// Extra picture shown inside the intellectual-property card (index 1)
+const IP_EXTRA_IMAGE = '/media/certifications/um-letter.jpg'
+
 export default function Certifications() {
   const { t } = useLanguage()
 
@@ -33,6 +36,20 @@ export default function Certifications() {
                 className="h-full w-full object-contain p-2 transition-transform duration-300 group-hover:scale-[1.02]"
               />
             </div>
+            {i === 1 && (
+              <figure className="mt-3">
+                <div className="overflow-hidden rounded-xl border border-line/60 bg-paper/5">
+                  <img
+                    src={IP_EXTRA_IMAGE}
+                    alt={t.certifications.extraCaption}
+                    className="h-auto w-full object-contain p-2 transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                </div>
+                <figcaption className="mt-2 text-xs leading-relaxed text-sage">
+                  {t.certifications.extraCaption}
+                </figcaption>
+              </figure>
+            )}
             <h3 className="mt-4 font-display text-base text-paper">{item.title}</h3>
             <p className="mt-1 text-xs leading-relaxed text-sage">{item.desc}</p>
           </div>

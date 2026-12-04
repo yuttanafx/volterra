@@ -102,10 +102,10 @@ export const translations = {
         'ตรวจเช็กเครื่องกำเนิดไฟฟ้าของคุณวันนี้ ก่อนที่ความเสียหายจะมาเยือน ระบบ CRM ของ Terravolteco ช่วยให้คุณตรวจสอบสถานะเครื่องและติดตามประสิทธิภาพการทำงานได้ตลอด 24 ชั่วโมง',
       links: [
         {
-          title: 'สถานะเครื่อง CRM',
-          desc: 'ตรวจสอบสถานะเครื่องกำเนิดไฟฟ้าและติดตามประสิทธิภาพการทำงานแบบเรียลไทม์',
-          href: 'https://www.terravolteco.site/',
-          cta: 'เข้าสู่ระบบตรวจสอบสถานะ',
+          title: 'Ai fintech',
+          desc: 'ระบบ AI Fintech สำหรับลูกค้า Terravolteco วิเคราะห์และบริหารจัดการด้านการเงินอย่างชาญฉลาด',
+          href: 'https://pichaifintech.click/',
+          cta: 'เข้าสู่ระบบ Ai fintech',
         },
         {
           title: 'บัญชีของฉัน',
@@ -210,7 +210,7 @@ export const translations = {
         { label: 'Line Official', value: 'สอบถามข้อมูลเพิ่มเติมผ่านไลน์', href: 'https://lin.ee/nzYBrcA' },
         {
           label: 'ที่อยู่บริษัท',
-          value: '38/13 หมู่ที่ 2 ตำบลหน้าไม้ อำเภอลาดหลุมแก้ว จังหวัดปทุมธานี 12140',
+          value: 'ชั้น 35 ดุสิต เซ็นทรัล พาร์ค 92 ถนนพระราม 4 แขวงสีลม เขตบางรัก กรุงเทพฯ 10500',
         },
       ],
       form: {
@@ -236,7 +236,7 @@ export const translations = {
       myAccount: 'บัญชีของฉัน',
       privacyPolicy: 'นโยบายความเป็นส่วนตัว',
       copyright:
-        '© 2026 Terravolteco | บริษัท เทอร์ราโวลท์อีโค จำกัด — สงวนลิขสิทธิ์ · 38/13 หมู่ที่ 2 ตำบลหน้าไม้ อำเภอลาดหลุมแก้ว จังหวัดปทุมธานี 12140',
+        '© 2026 Terravolteco | บริษัท เทอร์ราโวลท์อีโค จำกัด — สงวนลิขสิทธิ์ · ชั้น 35 ดุสิต เซ็นทรัล พาร์ค 92 ถนนพระราม 4 แขวงสีลม เขตบางรัก กรุงเทพฯ 10500',
     },
     pdpa: {
       title: 'การคุ้มครองข้อมูลส่วนบุคคล (PDPA)',
@@ -300,6 +300,7 @@ export const translations = {
     certifications: {
       heading: 'ความน่าเชื่อถือที่ตรวจสอบได้',
       sub: 'จดทะเบียนถูกต้องตามกฎหมาย พร้อมทรัพย์สินทางปัญญาที่ได้รับการคุ้มครอง',
+      extraCaption: 'หนังสือยืนยันความร่วมมือวิจัยและพัฒนา กับ Universiti Malaya (UMPEDAC)',
       items: [
         {
           title: 'จดทะเบียนนิติบุคคล',
@@ -414,10 +415,10 @@ export const translations = {
         'Check your generator today, before damage arrives. Terravolteco\u2019s CRM lets you monitor unit status and track performance around the clock.',
       links: [
         {
-          title: 'Unit Status CRM',
-          desc: 'Check your generator status and monitor performance in real time.',
-          href: 'https://www.terravolteco.site/',
-          cta: 'Open Status Dashboard',
+          title: 'Ai fintech',
+          desc: 'AI Fintech platform for Terravolteco customers: smart financial analysis and management.',
+          href: 'https://pichaifintech.click/',
+          cta: 'Open Ai fintech',
         },
         {
           title: 'My Account',
@@ -522,7 +523,7 @@ export const translations = {
         { label: 'Line Official', value: 'Reach out for more information via LINE', href: 'https://lin.ee/nzYBrcA' },
         {
           label: 'Company Address',
-          value: '38/13 Moo 2, Na Mai Subdistrict, Lat Lum Kaeo District, Pathum Thani 12140',
+          value: 'Level 35, Dusit Central Park, 92 Rama IV Rd, Si Lom, Bang Rak, Bangkok 10500, Thailand',
         },
       ],
       form: {
@@ -548,7 +549,7 @@ export const translations = {
       myAccount: 'My Account',
       privacyPolicy: 'Privacy Policy',
       copyright:
-        '© 2026 Terravolteco | Terravolt Eco Co., Ltd. — All rights reserved · 38/13 Moo 2, Na Mai Subdistrict, Lat Lum Kaeo District, Pathum Thani 12140',
+        '© 2026 Terravolteco | Terravolt Eco Co., Ltd. — All rights reserved · Level 35, Dusit Central Park, 92 Rama IV Rd, Si Lom, Bang Rak, Bangkok 10500, Thailand',
     },
     pdpa: {
       title: 'Personal Data Protection (PDPA)',
@@ -612,6 +613,7 @@ export const translations = {
     certifications: {
       heading: 'Verified & Trusted',
       sub: 'Legally registered, with protected intellectual property.',
+      extraCaption: 'Research & development confirmation letter from Universiti Malaya (UMPEDAC)',
       items: [
         {
           title: 'Company Registration',
