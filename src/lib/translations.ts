@@ -126,10 +126,10 @@ export const translations = {
           cta: 'เปิดเครื่องมือประเมิน',
         },
         {
-          title: 'ระบบสะสมแต้มเพื่อแลกรางวัล',
-          desc: 'สมนาคุณพิเศษสำหรับลูกค้าทุกท่านที่ใช้ผลิตภัณฑ์ Terravolteco',
-          href: 'https://tve-ecosystem-tech.vercel.app/',
-          cta: 'ดูระบบสะสมแต้ม',
+          title: 'เทคโนโลยีและสิทธิบัตรงานวิจัย',
+          desc: 'รวมเทคโนโลยี สิทธิบัตร และผลงานวิจัยของ Terravolteco',
+          href: 'https://hubterra.vercel.app/',
+          cta: 'ดูเทคโนโลยีและสิทธิบัตร',
         },
         {
           title: 'ฝ่ายซ่อมบำรุง',
@@ -446,10 +446,10 @@ export const translations = {
           cta: 'Open Assessment Tool',
         },
         {
-          title: 'Points & Rewards Program',
-          desc: 'Exclusive rewards for every customer using Terravolteco products.',
-          href: 'https://tve-ecosystem-tech.vercel.app/',
-          cta: 'View Rewards Program',
+          title: 'Technology & Research Patents',
+          desc: 'Terravolteco technology, patents and research work in one place.',
+          href: 'https://hubterra.vercel.app/',
+          cta: 'View Technology & Patents',
         },
         {
           title: 'Maintenance Department',
