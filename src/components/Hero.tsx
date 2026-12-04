@@ -48,7 +48,7 @@ export default function Hero() {
           {t.hero.ctaLearnMore}
         </Link>
         <a
-          href="https://terravolt-eco.click/membership-login/"
+          href="https://dealer-customer.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
           className="rounded-full border border-line px-14 py-5 text-base font-medium text-paper transition-colors duration-200 hover:border-volt hover:text-volt"
