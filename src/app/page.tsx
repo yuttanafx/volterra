@@ -1,6 +1,7 @@
 import VideoBackground from '@/components/VideoBackground'
 import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
+import VideoShowcase from '@/components/VideoShowcase'
 import QuickLinks from '@/components/QuickLinks'
 import Certifications from '@/components/Certifications'
 import Footer from '@/components/Footer'
@@ -13,6 +14,7 @@ export default function Home() {
       <div className="relative z-10">
         <Navbar />
         <Hero />
+        <VideoShowcase />
         <QuickLinks />
         <Certifications />
         <Footer />

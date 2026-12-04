@@ -297,10 +297,13 @@ export const translations = {
       confidential: 'เอกสารฉบับเต็มโปรดติดต่อเป็นการส่วนตัว',
       close: 'ปิด',
     },
+    video: {
+      heading: 'วิดีโอแนะนำ',
+      sub: 'ดูหลักการทำงานของระบบพลังงานสะอาด Terravolteco',
+    },
     certifications: {
       heading: 'ความน่าเชื่อถือที่ตรวจสอบได้',
       sub: 'จดทะเบียนถูกต้องตามกฎหมาย พร้อมทรัพย์สินทางปัญญาที่ได้รับการคุ้มครอง',
-      extraCaption: 'หนังสือยืนยันความร่วมมือวิจัยและพัฒนา กับ Universiti Malaya (UMPEDAC)',
       items: [
         {
           title: 'จดทะเบียนนิติบุคคล',
@@ -309,6 +312,10 @@ export const translations = {
         {
           title: 'ทรัพย์สินทางปัญญา',
           desc: 'อนุสิทธิบัตรและเครื่องหมายการค้าที่จดทะเบียนคุ้มครองแล้ว',
+        },
+        {
+          title: 'การพัฒนาและวิจัย',
+          desc: 'หนังสือยืนยันความร่วมมือวิจัยและพัฒนา กับ Universiti Malaya (UMPEDAC)',
         },
       ],
     },
@@ -610,10 +617,13 @@ export const translations = {
       confidential: 'For the full document, please contact us privately.',
       close: 'Close',
     },
+    video: {
+      heading: 'Intro Video',
+      sub: 'See how the Terravolteco clean energy system works.',
+    },
     certifications: {
       heading: 'Verified & Trusted',
       sub: 'Legally registered, with protected intellectual property.',
-      extraCaption: 'Research & development confirmation letter from Universiti Malaya (UMPEDAC)',
       items: [
         {
           title: 'Company Registration',
@@ -622,6 +632,10 @@ export const translations = {
         {
           title: 'Intellectual Property',
           desc: 'Registered petty patents and trademarks under legal protection.',
+        },
+        {
+          title: 'Research & Development',
+          desc: 'Confirmation letter for R&D collaboration with Universiti Malaya (UMPEDAC).',
         },
       ],
     },

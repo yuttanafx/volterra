@@ -1,6 +1,6 @@
 // Static still image background (replaces the previous looping video).
 // Swap the file in /public/media/ to change the picture.
-const IMAGE_URL = '/media/hero-clean-energy.jpg'
+const IMAGE_URL = '/media/hero-background.jpg'
 
 export default function VideoBackground() {
   return (
