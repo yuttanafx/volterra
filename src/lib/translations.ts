@@ -128,7 +128,7 @@ export const translations = {
         {
           title: 'เทคโนโลยีและสิทธิบัตรงานวิจัย',
           desc: 'รวมเทคโนโลยี สิทธิบัตร และผลงานวิจัยของ Terravolteco',
-          href: 'https://hubterra.vercel.app/',
+          href: 'https://hubtech.terravolteco.online/',
           cta: 'ดูเทคโนโลยีและสิทธิบัตร',
         },
         {
@@ -448,7 +448,7 @@ export const translations = {
         {
           title: 'Technology & Research Patents',
           desc: 'Terravolteco technology, patents and research work in one place.',
-          href: 'https://hubterra.vercel.app/',
+          href: 'https://hubtech.terravolteco.online/',
           cta: 'View Technology & Patents',
         },
         {
