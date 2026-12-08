@@ -104,7 +104,7 @@ export const translations = {
         {
           title: 'Ai fintech',
           desc: 'ระบบ AI Fintech สำหรับลูกค้า Terravolteco วิเคราะห์และบริหารจัดการด้านการเงินอย่างชาญฉลาด',
-          href: 'https://pichaifintech.click/',
+          href: 'https://hub.pichaifintech.click/',
           cta: 'เข้าสู่ระบบ Ai fintech',
         },
         {
