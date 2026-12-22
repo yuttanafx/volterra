@@ -1,49 +1,51 @@
 'use client'
 
 import Link from 'next/link'
+import { IBM_Plex_Sans_Thai } from 'next/font/google'
 import EnergyPulse from './EnergyPulse'
 import { useLanguage } from './LanguageProvider'
+
+const heroFont = IBM_Plex_Sans_Thai({
+  subsets: ['thai', 'latin'],
+  weight: ['400', '500', '600'],
+})
 
 export default function Hero() {
   const { t } = useLanguage()
 
   return (
     <section
-      className="relative z-10 flex flex-col items-center justify-center px-6 pb-24 text-center"
-      style={{ paddingTop: 'calc(8rem - 40px)' }}
+      className={`${heroFont.className} relative z-10 flex flex-col items-center justify-center px-6 pb-24 text-center`}
+      // soft halo in the page colour keeps text readable over the photo, in both themes
+      style={{
+        paddingTop: 'calc(8rem - 40px)',
+        textShadow: '0 1px 3px var(--color-ink), 0 0 24px var(--color-ink)',
+      }}
     >
-      <p className="mb-6 font-mono text-xs uppercase tracking-[0.3em] text-volt animate-fade-rise">
-        {t.hero.eyebrow}
+      <p className="text-2xl font-semibold tracking-wide text-volt sm:text-3xl animate-fade-rise">
+        {t.hero.lines[0][0].text}
       </p>
 
-      <h1
-        className="font-display max-w-5xl text-5xl font-normal text-paper sm:text-7xl md:text-8xl animate-fade-rise"
-        style={{ lineHeight: 0.98, letterSpacing: '-2px' }}
-      >
-        {t.hero.lines.map((line, i) => (
-          <span key={i}>
-            {line.map((seg, j) =>
-              'em' in seg && seg.em ? (
-                <em key={j} className="italic text-volt">
-                  {seg.text}{' '}
-                </em>
-              ) : (
-                <span key={j}>{seg.text} </span>
-              )
-            )}
-            {i < t.hero.lines.length - 1 && <br />}
+      <h1 className="mt-5 max-w-4xl text-4xl font-semibold leading-snug text-paper sm:text-5xl md:text-6xl md:leading-snug animate-fade-rise">
+        {t.hero.lines.slice(1).map((line, i) => (
+          <span key={i} className="block">
+            <span className={line.some((seg) => 'em' in seg && seg.em) ? 'text-volt' : undefined}>
+              {line.map((seg) => seg.text).join(' ')}
+            </span>
           </span>
         ))}
       </h1>
 
-      <p className="mt-8 max-w-2xl text-base leading-relaxed text-sage sm:text-lg animate-fade-rise-delay">
+      <p className="mt-6 max-w-2xl text-base font-medium leading-loose text-paper sm:text-lg animate-fade-rise-delay">
         {t.hero.paragraph}
       </p>
 
-      <div className="mt-12 flex flex-col items-center gap-4 sm:flex-row animate-fade-rise-delay">
+      <p className="mt-4 text-sm font-medium text-volt animate-fade-rise-delay">{t.hero.eyebrow}</p>
+
+      <div style={{ textShadow: 'none' }} className="mt-10 flex flex-col items-center gap-4 sm:flex-row animate-fade-rise-delay">
         <Link
           href="/environment"
-          className="rounded-full bg-volt px-14 py-5 text-base font-medium text-ink transition-transform duration-200 hover:scale-[1.03]"
+          className="rounded-lg bg-volt px-10 py-4 text-base font-medium text-ink transition-transform duration-200 hover:scale-[1.03]"
         >
           {t.hero.ctaLearnMore}
         </Link>
@@ -51,7 +53,7 @@ export default function Hero() {
           href="https://dealer-customer.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
-          className="rounded-full border border-line px-14 py-5 text-base font-medium text-paper transition-colors duration-200 hover:border-volt hover:text-volt"
+          className="rounded-lg border border-paper bg-ink px-10 py-4 text-base font-medium text-paper transition-colors duration-200 hover:border-volt hover:text-volt"
         >
           {t.hero.ctaMember}
         </a>
