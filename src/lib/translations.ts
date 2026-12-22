@@ -12,14 +12,14 @@ export const translations = {
       cta: 'เริ่มต้นเปลี่ยนผ่าน',
     },
     hero: {
-      eyebrow: '100% พลังงานสะอาด · ปล่อยคาร์บอนเป็นศูนย์ · ตั้งแต่ปี 2025',
+      eyebrow: 'โซลูชันพลังงานสะอาด ก่อตั้งปี 2025',
       lines: [
         [{ text: 'Terravolteco' }],
-        [{ text: 'พลังงานที่' }, { text: 'เป็นมิตรกับสิ่งแวดล้อม', em: true }],
-        [{ text: 'เพื่ออนาคตที่' }, { text: 'ยั่งยืนกว่า', em: true }],
+        [{ text: 'พลังงานสะอาด' }],
+        [{ text: 'เพื่ออนาคตที่ยั่งยืน', em: true }],
       ],
       paragraph:
-        'เทอร์ร่าโวลท์อิโค่ คือผู้นำด้านการพัฒนาและประยุกต์ใช้เทคโนโลยีพลังงานสะอาดแห่งอนาคต ผสานโซลาร์เซลล์ประสิทธิภาพสูง ไมโครกริดอัจฉริยะด้วย AI และระบบกักเก็บพลังงานขั้นสูง เพื่อขับเคลื่อนการเปลี่ยนแปลงด้านพลังงานทั่วโลก ด้วยโซลูชันที่เป็นมิตรต่อสิ่งแวดล้อมและยั่งยืนในระยะยาว',
+        'เทอร์ร่าโวลท์อิโค่ พัฒนาโซลูชันพลังงานที่ผสานโซลาร์เซลล์ประสิทธิภาพสูง ไมโครกริดอัจฉริยะ และระบบกักเก็บพลังงาน เพื่อการใช้พลังงานที่คุ้มค่าและเป็นมิตรต่อสิ่งแวดล้อม',
       ctaLearnMore: 'เรียนรู้เพิ่มเติม',
       ctaMember: 'พื้นที่สมาชิก',
       pulseLabel: 'พลังงานสะสมทั่วเครือข่าย · วันนี้',
@@ -333,14 +333,14 @@ export const translations = {
       cta: 'Start the Transition',
     },
     hero: {
-      eyebrow: '100% Clean Energy · Zero Carbon Emissions · Since 2025',
+      eyebrow: 'Clean energy solutions, established 2025',
       lines: [
         [{ text: 'Terravolteco' }],
-        [{ text: 'Energy that is' }, { text: 'kind to the planet', em: true }],
-        [{ text: 'for a' }, { text: 'more sustainable future', em: true }],
+        [{ text: 'Clean energy' }],
+        [{ text: 'for a sustainable future', em: true }],
       ],
       paragraph:
-        'Terravolteco is a leader in developing and applying next-generation clean energy technology. We combine high-efficiency solar, AI-driven smart microgrids, and advanced energy storage to drive the global energy transition with solutions that are environmentally friendly, highly efficient, and built for the long term.',
+        'Terravolteco develops energy solutions that combine high-efficiency solar, smart microgrids and energy storage, for efficient and environmentally responsible power.',
       ctaLearnMore: 'Learn More',
       ctaMember: 'Member Area',
       pulseLabel: 'Energy generated network-wide · Today',
