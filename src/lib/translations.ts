@@ -298,6 +298,7 @@ export const translations = {
       close: 'ปิด',
     },
     video: {
+      photoAlt: 'เครื่อง ION Storage Power',
       heading: 'วิดีโอแนะนำ',
       sub: 'ดูหลักการทำงานของระบบพลังงานสะอาด Terravolteco',
     },
@@ -618,6 +619,7 @@ export const translations = {
       close: 'Close',
     },
     video: {
+      photoAlt: 'ION Storage Power unit',
       heading: 'Intro Video',
       sub: 'See how the Terravolteco clean energy system works.',
     },
