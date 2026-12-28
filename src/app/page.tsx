@@ -1,6 +1,7 @@
 import VideoBackground from '@/components/VideoBackground'
 import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
+import FacebookPage from '@/components/FacebookPage'
 import VideoShowcase from '@/components/VideoShowcase'
 import QuickLinks from '@/components/QuickLinks'
 import Certifications from '@/components/Certifications'
@@ -17,7 +18,7 @@ export default function Home() {
         <VideoShowcase />
         <QuickLinks />
         <Certifications />
-        <Footer />
+        <Footer aside={<FacebookPage />} />
       </div>
       <PdpaConsent />
     </main>

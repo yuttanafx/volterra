@@ -3,12 +3,19 @@
 import Link from 'next/link'
 import { useLanguage } from './LanguageProvider'
 
-export default function Footer() {
+export default function Footer({ aside }: { aside?: React.ReactNode }) {
   const { t } = useLanguage()
 
   return (
     <footer className="relative z-10 border-t border-line px-6 py-12 md:px-8">
-      <div className="mx-auto flex max-w-7xl flex-col gap-10 md:flex-row md:items-start md:justify-between">
+      <div
+        className={`mx-auto flex max-w-7xl gap-10 md:items-start md:justify-between ${
+          aside ? 'flex-col-reverse md:flex-row' : 'flex-col md:flex-row'
+        }`}
+      >
+        {aside}
+        {/* with an aside, the text and links stack in the right-hand column */}
+        <div className={aside ? 'flex flex-col gap-10 md:max-w-xl' : 'contents'}>
         <div className="max-w-sm">
           <p className="font-display text-2xl text-paper">
             Terravolteco<sup className="text-xs text-volt">®</sup>
@@ -80,6 +87,7 @@ export default function Footer() {
               </li>
             </ul>
           </div>
+        </div>
         </div>
       </div>
 
