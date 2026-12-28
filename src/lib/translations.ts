@@ -109,15 +109,9 @@ export const translations = {
         },
         {
           title: 'บัญชีของฉัน',
-          desc: 'จัดการข้อมูลบัญชี คำสั่งซื้อ และประวัติการใช้งานของคุณ',
+          desc: 'จัดการข้อมูลบัญชี คำสั่งซื้อ และประวัติการใช้งานของคุณ ส่วนแบ่งค่าการตลาดของผู้ใช้บริการ',
           href: 'https://dealer-customer.vercel.app/',
           cta: 'เข้าสู่บัญชีของฉัน',
-        },
-        {
-          title: 'พื้นที่สมาชิก',
-          desc: 'เข้าสู่ระบบสมาชิกเพื่อดูสิทธิประโยชน์และสั่งซื้อผลิตภัณฑ์',
-          href: 'https://terravolt-eco.click/membership-login/',
-          cta: 'เข้าสู่ระบบสมาชิก',
         },
         {
           title: 'ประเมินคาร์บอนเครดิต',
@@ -127,15 +121,9 @@ export const translations = {
         },
         {
           title: 'เทคโนโลยีและสิทธิบัตรงานวิจัย',
-          desc: 'รวมเทคโนโลยี สิทธิบัตร และผลงานวิจัยของ Terravolteco',
+          desc: 'รวมเทคโนโลยี สิทธิบัตร และผลงานวิจัยของ Terravolteco ระบบนิเวศของเทคโนโลยีมหาภาค',
           href: 'https://hubtech.terravolteco.online/',
           cta: 'ดูเทคโนโลยีและสิทธิบัตร',
-        },
-        {
-          title: 'ฝ่ายซ่อมบำรุง',
-          desc: 'แจ้งซ่อมและติดตามงานบำรุงรักษาเครื่องกำเนิดไฟฟ้า',
-          href: 'https://astoenergy.site/',
-          cta: 'ติดต่อฝ่ายซ่อมบำรุง',
         },
       ],
       earthEyebrow: 'ส่วนร่วมในการรักษ์โลก',
@@ -430,15 +418,9 @@ export const translations = {
         },
         {
           title: 'My Account',
-          desc: 'Manage your account details, orders, and usage history.',
+          desc: 'Manage your account details, orders, and usage history. Marketing fee share for service users.',
           href: 'https://dealer-customer.vercel.app/',
           cta: 'Go to My Account',
-        },
-        {
-          title: 'Member Area',
-          desc: 'Sign in to your membership to view benefits and order products.',
-          href: 'https://terravolt-eco.click/membership-login/',
-          cta: 'Sign In to Membership',
         },
         {
           title: 'Carbon Credit Assessment',
@@ -448,15 +430,9 @@ export const translations = {
         },
         {
           title: 'Technology & Research Patents',
-          desc: 'Terravolteco technology, patents and research work in one place.',
+          desc: 'Terravolteco technology, patents and research work in one place. A macro-scale technology ecosystem.',
           href: 'https://hubtech.terravolteco.online/',
           cta: 'View Technology & Patents',
-        },
-        {
-          title: 'Maintenance Department',
-          desc: 'Report issues and track generator maintenance work.',
-          href: 'https://astoenergy.site/',
-          cta: 'Contact Maintenance',
         },
       ],
       earthEyebrow: 'Doing Our Part for the Planet',

@@ -6,10 +6,8 @@ import { useLanguage } from '@/components/LanguageProvider'
 const CRM_IMAGES = [
   '/media/crm/unit-status.jpg',
   '/media/crm/my-account.jpg',
-  '/media/crm/member-area.jpg',
   '/media/crm/carbon-credit.jpg',
   '/media/crm/rewards.jpg',
-  '/media/crm/maintenance.jpg',
 ]
 
 export default function CrmPage() {
@@ -29,7 +27,7 @@ export default function CrmPage() {
       </section>
 
       <section className="relative z-10 mx-auto max-w-7xl px-6 pb-20 md:px-8">
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {c.links.map((item, i) => (
             <div
               key={item.title}
