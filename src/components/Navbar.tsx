@@ -40,7 +40,7 @@ export default function Navbar() {
               <Link
                 href={item.href}
                 className="text-sm transition-colors hover:text-paper"
-                style={{ color: active ? '#F4F7F2' : '#9CB3AA' }}
+                style={{ color: active ? 'var(--color-paper)' : 'var(--color-sage)' }}
               >
                 {item.label}
               </Link>
@@ -86,7 +86,7 @@ export default function Navbar() {
                     href={item.href}
                     onClick={() => setOpen(false)}
                     className="block rounded-lg px-3 py-3 text-sm"
-                    style={{ color: active ? '#F4F7F2' : '#9CB3AA' }}
+                    style={{ color: active ? 'var(--color-paper)' : 'var(--color-sage)' }}
                   >
                     {item.label}
                   </Link>
