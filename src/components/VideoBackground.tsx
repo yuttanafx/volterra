@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useRef } from 'react'
+import { useEffect, useId, useRef } from 'react'
 
 export default function VideoBackground() {
   const ref = useRef<HTMLCanvasElement>(null)
@@ -9,7 +9,7 @@ export default function VideoBackground() {
     const rnd = (i: number) => { const x = Math.sin(i * 127.1) * 43758.5453; return x - Math.floor(x) }
     const size = () => {
       const d = Math.min(window.devicePixelRatio || 1, 2)
-      W = window.innerWidth; H = window.innerHeight
+      W = cv.clientWidth; H = cv.clientHeight
       cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0)
     }
     const glow = (x: number, y: number, r: number, c: string) => {
@@ -75,7 +75,9 @@ export default function VideoBackground() {
         g.lineTo(W, H); g.fill(); g.globalAlpha = .5
       }
       hill(.855, 4, L ? 'rgba(160,203,222,.95)' : 'rgba(3,58,88,.92)')
-      ;[[.05, .2], [.11, .13], [.935, .23], [.98, .15]].forEach(([x, h], i) => turbine(W * x, H * .865, H * h, t * (1.1 + i * .15) + i))
+      // below 1280px the turbines are drawn with the cell in its own scene, on one ground line
+      const spots = window.innerWidth < 1280 ? [] : [[.05, .2], [.11, .13], [.935, .23], [.98, .15]]
+      spots.forEach(([x, h], i) => turbine(W * x, H * .865, H * h, t * (1.1 + i * .15) + i))
       hill(.95, 14, L ? '#8fbdd3' : '#022a44')
     }
     size()
@@ -88,15 +90,28 @@ export default function VideoBackground() {
     if (still) draw(0); else id = requestAnimationFrame(loop)
     return () => { cancelAnimationFrame(id); window.removeEventListener('resize', resize); themeWatch.disconnect() }
   }, [])
-  const wire = 'M272,153 V106 Q272,91 290,91 H690 Q706,91 706,108 V152'
   return (
     <>
       <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 h-screen w-screen" />
-      <div aria-hidden className="pointer-events-none fixed hidden xl:block" style={{ right: '6vw', bottom: '13.5vh', opacity: .5, width: 'min(350px, 25vw)' }}>
-        <svg viewBox="0 0 897 530" className="block w-full overflow-visible">
+      {/* small screens: same ground line as the wide layout, centred, behind the content */}
+      <HydrogenCell scene className="fixed bottom-[calc(13.5vh-min(3.9vw,2.93vh))] left-1/2 w-[min(100vw,75vh)] -translate-x-1/2 xl:hidden" />
+      <HydrogenCell className="fixed bottom-[13.5vh] right-[6vw] hidden w-[min(350px,25vw)] xl:block" />
+    </>
+  )
+}
+
+export function HydrogenCell({ className, scene = false }: { className: string; scene?: boolean }) {
+  // unique ids: the page renders one copy for wide screens and one for small screens
+  const id = useId()
+  const bulb = 'bulb' + id
+  const cutout = 'cutout' + id
+  const wire = 'M272,153 V106 Q272,91 290,91 H690 Q706,91 706,108 V152'
+  return (
+    <div aria-hidden className={`pointer-events-none opacity-50 ${className}`}>
+        <svg viewBox={scene ? '-93 -30 1100 600' : '9 0 897 530'} className="block w-full overflow-visible">
           <defs>
-            <radialGradient id="bulb"><stop offset="0" stopColor="#ffd86b" stopOpacity=".9" /><stop offset="1" stopColor="#ff9a1f" stopOpacity="0" /></radialGradient>
-            <clipPath id="cutout">
+            <radialGradient id={bulb}><stop offset="0" stopColor="#ffd86b" stopOpacity=".9" /><stop offset="1" stopColor="#ff9a1f" stopOpacity="0" /></radialGradient>
+            <clipPath id={cutout}>
               <polygon points="163,182 250,148 720,148 752,178 746,300 734,528 196,524 184,380" />
               <rect x="262" y="90" width="21" height="66" />
               <rect x="270" y="82" width="438" height="19" rx="9" />
@@ -105,10 +120,29 @@ export default function VideoBackground() {
               <circle cx="502" cy="40" r="28" />
             </clipPath>
           </defs>
+          {/* small screens: turbines and ground share the cell's baseline (y = 527) */}
+          {scene && (
+            <>
+              {[[10, 330], [125, 220], [890, 350]].map(([x, h], i) => (
+                <g key={'t' + i} transform={`translate(${x} 527)`} fill="#d7f8ff">
+                  <path d={`M${-h * 0.025},0 L${-h * 0.008},${-h} H${h * 0.008} L${h * 0.025},0 Z`} />
+                  <g transform={`translate(0 ${-h})`}>
+                    <g>
+                      {[0, 120, 240].map((a) => (
+                        <path key={a} transform={`rotate(${a})`} d={`M0,0 Q${h * 0.07},${-h * 0.18} 0,${-h * 0.5} Q${-h * 0.015},${-h * 0.2} 0,0 Z`} />
+                      ))}
+                      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur={`${5 + i}s`} repeatCount="indefinite" />
+                    </g>
+                  </g>
+                </g>
+              ))}
+              <rect x="-600" y="525" width="2100" height="45" fill="#043a55" />
+            </>
+          )}
           <ellipse cx="460" cy="527" rx="320" ry="14" fill="rgba(0,10,30,.55)" />
-          <image href="/media/hydride-cell.jpg" width="897" height="553" clipPath="url(#cutout)" />
+          <image href="/media/hydride-cell.jpg" width="897" height="553" clipPath={`url(#${cutout})`} />
           <g className="motion-reduce:hidden">
-          <circle cx="502" cy="40" r="75" fill="url(#bulb)">
+          <circle cx="502" cy="40" r="75" fill={`url(#${bulb})`}>
             <animate attributeName="opacity" values=".15;.9;.15" dur="2s" repeatCount="indefinite" />
           </circle>
           {[0, 1, 2, 3, 4].map((i) => (
@@ -131,6 +165,5 @@ export default function VideoBackground() {
           </g>
         </svg>
       </div>
-    </>
   )
 }
